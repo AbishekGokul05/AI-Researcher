@@ -1,0 +1,5 @@
+docs/
+.env
+__pycache__
+venv
+/interview_guide
